@@ -1,0 +1,8 @@
+/.lake
+*.olean
+*.ilean
+*.trace
+*.c
+.DS_Store
+Sqg/Choice/NOTES.md
+Sqg/Strip/NOTES.md
